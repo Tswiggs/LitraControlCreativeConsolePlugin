@@ -1,0 +1,24 @@
+type: plugin4
+name: LitraControl
+displayName: Litra Control
+version: 0.1.0
+author: Tswiggs
+copyright: Copyright (c) 2025 Tswiggs
+
+# Plugin description
+description: Control your Logitech Litra Glow lighting device from the MX Creative Console
+
+# Supported devices
+supportedDevices:
+  - MXCreativeConsole
+
+# Platform-specific configuration
+pluginFileName: LitraControlPlugin.dll
+pluginFolderWin: win
+pluginFolderMac: mac
+
+# Minimum required version of Logi Options+
+minOptionsVersion: 1.0.0
+
+# Plugin capabilities (to be defined during implementation)
+capabilities: []

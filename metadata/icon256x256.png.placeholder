@@ -1,0 +1,8 @@
+This is a placeholder for the plugin icon.
+The actual icon256x256.png file (256x256 pixels, PNG format) should be created before distribution.
+
+Icon requirements:
+- Format: PNG
+- Size: 256x256 pixels
+- Transparent background recommended
+- Should represent the Litra Glow device or lighting concept
