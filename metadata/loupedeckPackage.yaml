@@ -20,5 +20,30 @@ pluginFolderMac: mac
 # Minimum required version of Logi Options+
 minOptionsVersion: 1.0.0
 
-# Plugin capabilities (to be defined during implementation)
-capabilities: []
+# Plugin actions
+actions:
+  - id: com.tswiggs.litra.power.toggle
+    name: Toggle Power
+    description: Toggle the power state of your Litra Glow light
+    class: LitraControlPlugin.Actions.PowerToggleAction
+    states:
+      - name: Off
+        image: images/power_off.png
+      - name: On
+        image: images/power_on.png
+
+  - id: com.tswiggs.litra.power.on
+    name: Power On
+    description: Turn on your Litra Glow light
+    class: LitraControlPlugin.Actions.PowerOnAction
+    image: images/power_on.png
+
+  - id: com.tswiggs.litra.power.off
+    name: Power Off
+    description: Turn off your Litra Glow light
+    class: LitraControlPlugin.Actions.PowerOffAction
+    image: images/power_off.png
+
+# Plugin capabilities
+capabilities:
+  - actions

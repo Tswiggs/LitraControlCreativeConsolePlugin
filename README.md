@@ -35,13 +35,48 @@ LitraControlCreativeConsolePlugin/
 └── README.md
 ```
 
+## Features
+
+### Implemented
+- ✅ Power toggle (on/off/toggle)
+- ✅ Automatic device discovery
+- ✅ USB HID communication
+- ✅ Multi-device support (uses primary device)
+
+### Planned
+- ⏳ Brightness control (0-250 lux)
+- ⏳ Color temperature control (2700K-6500K)
+- ⏳ Button LED feedback
+- ⏳ Action icons
+
 ## Building
 
-TBD - Build instructions will be added once implementation begins.
+### Prerequisites
+- .NET SDK 8.0 or later
+- Visual Studio 2022 or VS Code with C# extension
+
+### Build Commands
+
+**Windows:**
+```bash
+dotnet restore src/LitraControlPlugin.csproj
+dotnet build src/LitraControlPlugin.csproj -c Release -o win
+```
+
+**macOS:**
+```bash
+dotnet restore src/LitraControlPlugin.csproj
+dotnet build src/LitraControlPlugin.csproj -c Release -o mac
+```
 
 ## Installation
 
-TBD - Installation instructions will be added once the plugin is functional.
+1. Build the plugin for your platform (see above)
+2. Use the Logi Plugin Tool to package the plugin
+3. Install via Logi Options+ software
+4. Assign actions to MX Creative Console buttons
+
+See [IMPLEMENTATION.md](IMPLEMENTATION.md) for detailed technical documentation.
 
 ## License
 

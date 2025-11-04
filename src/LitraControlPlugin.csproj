@@ -19,6 +19,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- HID library for USB communication with Litra devices -->
+    <PackageReference Include="HidSharp" Version="2.1.0" />
     <!-- Logi Actions SDK package will be added here once development begins -->
     <!-- <PackageReference Include="Logi.Plugin.SDK" Version="x.x.x" /> -->
   </ItemGroup>
